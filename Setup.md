@@ -1,5 +1,3 @@
-## Setup
-
 ### Requirements
 
 - Angular 4 or greater
@@ -44,7 +42,7 @@ import { PioneerTreeService } from "@pioneer-code/pioneer-tree"
 export class AppModule { }
 ```
 
-### Markup
+### Basic Markup
 
 ```html
 <ng-template #nodeTemplate let-node>
