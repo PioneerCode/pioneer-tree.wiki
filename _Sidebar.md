@@ -1,2 +1,2 @@
-[Home](Home.md)
-[Setup](Setup.md)
+ - [[Home]]
+ - [[Setup]]
