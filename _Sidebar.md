@@ -1,5 +1,6 @@
  - [[Home]]
  - <a href="https://pioneercode.github.io/pioneer-tree" target="_blank">Demo</a>
  - [[Setup]]
+ - [[Component Structure|ComponentStructure]]
  - <a href="https://github.com/PioneerCode/pioneer-tree/blob/master/CHANGELOG.md" target="_blank">Changelog</a>
  - <a href="https://github.com/PioneerCode/pioneer-tree/blob/master/CONTRIBUTING.md" target="_blank">Contributing</a>

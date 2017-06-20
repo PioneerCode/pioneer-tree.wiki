@@ -42,6 +42,12 @@ import { PioneerTreeService } from "@pioneer-code/pioneer-tree"
 export class AppModule { }
 ```
 
+### Styles
+
+```html
+<link rel="stylesheet" href="pioneer-tree.css">
+```
+
 ### Basic Markup
 
 ```html
