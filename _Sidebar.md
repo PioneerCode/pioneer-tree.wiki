@@ -1,2 +1,5 @@
  - [[Home]]
+ - <a href="https://pioneercode.github.io/pioneer-tree" target="_blank">Demo</a>
  - [[Setup]]
+ - <a href="CHANGELOG.md" target="_blank">CHANGELOG</a>
+ - <a href="CONTRIBUTING.md" target="_blank">CONTRIBUTING</a>
