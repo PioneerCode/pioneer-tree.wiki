@@ -6,5 +6,6 @@ Pioneer Tree is an Angular 4 and up tree component the aims to stay out of your 
 - [[Setup]]
 - [[Component Structure|ComponentStructure]]
 - [[API]]
+- [[Coming Soon|ComingSoon]]
 - <a href="https://github.com/PioneerCode/pioneer-tree/blob/master/CHANGELOG.md" target="_blank">Changelog</a>
 - <a href="https://github.com/PioneerCode/pioneer-tree/blob/master/CONTRIBUTING.md" target="_blank">Contributing</a>
