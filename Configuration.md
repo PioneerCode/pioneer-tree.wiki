@@ -7,6 +7,10 @@ Pioneer Tree can be configured by passing a configuration object to the **pionee
 }
 ```
 
+```html
+[configuration]="configuration"
+```
+
 ## childPropertyName
 
 Tell Pioneer Tree where to find a child collection.
