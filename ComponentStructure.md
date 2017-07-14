@@ -1,4 +1,4 @@
-Pioneer Tree is collection of components, of which, **pioneer-tree** is the top level parent. 
+Pioneer Tree is a collection of components, of which, **pioneer-tree** is the top level parent. 
 Below is a representation of how this collection of components is related.
 
 ```
@@ -9,7 +9,7 @@ pioneer-tree                        => Root of tree
     pioneer-tree-repeater           => Adds ability to dynamically build tree
 ```
 
-Following is a description of a individual component's functionality. 
+Following is a description of component functionality. 
 
 ## pioneer-tree
 
@@ -21,7 +21,7 @@ Following is a description of a individual component's functionality.
 
 #### nodes
 
-Collection of objects use to represent a tree.
+A collection of objects used to represent a tree.
 
 #### configuration
 
@@ -30,11 +30,15 @@ For more information, please visit the [configuration wiki page](Configuration.m
 
 ## pioneer-tree-node
 
+### Selectors
+- pioneer-tree-node
+- pt-node
+
 ### Input()
 
 #### node
 
-Individual object that represents a node in the tree. 
+An individual object that represents a node in the tree. 
 This object is an index of the **nodes** input() located on the **pioneer-tree** 
 and **pioneer-tree-repeater** components
 
@@ -46,10 +50,6 @@ Template the represents the UI of a given node.
 
 Template the represents the markup to produce x-number of nodes.
 
-### Selectors
-- pioneer-tree-node
-- pt-node
-
 ## pioneer-tree-collapse
 
 ### Selectors
@@ -60,7 +60,7 @@ Template the represents the markup to produce x-number of nodes.
 
 #### node
 
-Individual object that represents a node in the tree. 
+An individual object that represents a node in the tree. 
 This object is an index of the **nodes** input() located on the **pioneer-tree** 
 and **pioneer-tree-repeater** components
 
@@ -74,7 +74,7 @@ and **pioneer-tree-repeater** components
 
 #### node
 
-Individual object that represents a node in the tree. 
+An individual object that represents a node in the tree. 
 This object is an index of the **nodes** input() located on the **pioneer-tree** 
 and **pioneer-tree-repeater** components
 
@@ -86,6 +86,6 @@ and **pioneer-tree-repeater** components
 
 #### nodes
 
-Collection of objects use to represent a path on your root tree. 
+A collection of objects used to represent a path on your root tree. 
 This collection will be a property on the index of your parent node collection 
 located in your **pioneer-tree** component. 
