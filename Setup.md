@@ -48,4 +48,4 @@ export class AppModule { }
 
 ### Basic Markup
 
-For information on how to structure your HTML, head on over to the [HTML](HTML.md) page.
+For information on how to structure your HTML, head on over to the [[HTML]] page.

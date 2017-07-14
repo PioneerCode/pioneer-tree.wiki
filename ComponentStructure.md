@@ -26,7 +26,7 @@ A collection of objects used to represent a tree.
 #### configuration
 
 Pioneer tree is configurable through the configuration input object. 
-For more information, please visit the [configuration wiki page](Configuration.md)
+For more information, please visit the [[configuration wiki page|Configuration]].
 
 ## pioneer-tree-node
 
