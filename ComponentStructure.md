@@ -17,7 +17,7 @@ Following is a description of component functionality.
 - pioneer-tree
 - pt
 
-### Input()
+### @Input()
 
 #### nodes
 
@@ -34,13 +34,13 @@ For more information, please visit the [[configuration wiki page|Configuration]]
 - pioneer-tree-node
 - pt-node
 
-### Input()
+### @Input()
 
 #### node
 
 An individual object that represents a node in the tree. 
-This object is an index of the **nodes** input() located on the **pioneer-tree** 
-and **pioneer-tree-repeater** components
+This object is an index of the **nodes** @Input() located on the **pioneer-tree** 
+and **pioneer-tree-repeater** components.
 
 #### nodeTemplate
 
@@ -56,12 +56,12 @@ Template the represents the markup to produce x-number of nodes.
 - pioneer-tree-collapse
 - pt-collapse
 
-### Input()
+### @Input()
 
 #### node
 
 An individual object that represents a node in the tree. 
-This object is an index of the **nodes** input() located on the **pioneer-tree** 
+This object is an index of the **nodes** @Input() located on the **pioneer-tree** 
 and **pioneer-tree-repeater** components
 
 ## pioneer-tree-handle
@@ -70,12 +70,12 @@ and **pioneer-tree-repeater** components
 - pioneer-tree-handle
 - pt-handle
   
-### Input()
+### @Input()
 
 #### node
 
 An individual object that represents a node in the tree. 
-This object is an index of the **nodes** input() located on the **pioneer-tree** 
+This object is an index of the **nodes** @Input() located on the **pioneer-tree** 
 and **pioneer-tree-repeater** components
 
 ## pioneer-tree-repeater
