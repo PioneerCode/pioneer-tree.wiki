@@ -3,6 +3,7 @@
 - [[Setup]]
 - [[Component Structure|ComponentStructure]]
 - [[HTML]]
+- [[Configuration]]
 - [[Events]]
 - [[Coming Soon|ComingSoon]]
 - <a href="https://github.com/PioneerCode/pioneer-tree/blob/master/CHANGELOG.md" target="_blank">Changelog</a>
