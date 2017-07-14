@@ -2,8 +2,8 @@ Pioneer Tree can be configured by passing a configuration object to the **pionee
 
 ```json
 {
-  'childPropertyName' : 'path.to.child', 
-  'sortPropertyName' : 'sort'
+  "childPropertyName" : "path.to.child", 
+  "sortPropertyName" : "sort"
 }
 ```
 
@@ -16,9 +16,9 @@ For example...
 ```json
 [
   {
-    'path: {
-      'to: {
-        'child" [
+    "path": {
+      "to": {
+        "child": [
         ]
       }
     }
