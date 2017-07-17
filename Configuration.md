@@ -3,7 +3,8 @@ Pioneer Tree can be configured by passing a configuration object to the **pionee
 ```json
 {
   "childPropertyName" : "path.to.child", 
-  "sortPropertyName" : "sort"
+  "sortPropertyName" : "sort",
+  "collapseAllOnLoad" : true
 }
 ```
 
@@ -38,3 +39,11 @@ If you are tracking a sort index in your base objects, Pioneer Tree will update 
 ### Default
 
 sort
+
+## collapseAllOnLoad
+
+Set to true if you want to collapse all nodes on component load.
+
+### Default
+
+false

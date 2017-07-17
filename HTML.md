@@ -5,7 +5,7 @@ A representation of a tree is made up of the following.
 ### pioneer-tree Component
 
 - The root markup representation of tree.
-- First iteration of top level nodes.
+  - Includes first iteration of top level nodes.
 
 ```html
 <ul pioneer-tree
@@ -44,7 +44,7 @@ A representation of a tree is made up of the following.
 ### repeaterTemplate
 
 - Representation of child node(s).
-- Produces nested children to the x-level
+- Produces nested children to the x-level.
 - In a typical implementation, the markup looks a lot like the pioneer-tree root markup.
   - Instead of iterating over top level nodes, child collections are targeted.
 
