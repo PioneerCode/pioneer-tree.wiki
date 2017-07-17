@@ -24,7 +24,7 @@ For example, in SystemJS you would add the following mapping.
 import { NgModule } from '@angular/core';
 import { BrowserModule } from '@angular/platform-browser';
 import { AppComponent } from './app.component';
-import { PioneerTreeModule } from './lib/pioneer-tree.module';
+import { PioneerTreeModule } from '@pioneer-code/pioneer-tree';
 
 @NgModule({
   imports: [
@@ -49,3 +49,41 @@ export class AppModule { }
 ### Basic Markup
 
 For information on how to structure your HTML, head on over to the [[HTML]] page.
+
+```html 
+<ng-template #repeaterTemplate let-node>
+    <ul pioneer-tree-repeater 
+      [nodes]="node.children">
+      <li pioneer-tree-node
+        *ngFor="let node of node.children"
+        (nodeDropped)="onNodeDropped($event)"
+        [nodeTemplate]="nodeTemplate"
+        [repeaterTemplate]="repeaterTemplate" 
+        [node]="node">
+      </li>
+    </ul>
+</ng-template>
+<ng-template #nodeTemplate let-node>
+  <span pioneer-tree-collapse 
+    [node]="node">
+    <i class="fa"
+      [ngClass]="this.node.pioneerTreeNode.isCollapsed() ? 'fa-folder' : 'fa-folder-open'">
+    </i>
+  </span>
+  <span pioneer-tree-handle 
+    [node]="node">
+    {{node.name}} - {{node.pioneerTreeNode.sortIndex}}
+  </span>
+</ng-template>
+<ul pioneer-tree
+  [configuration]="configuration"
+  [nodes]="nodes">
+  <li pioneer-tree-node
+      *ngFor="let node of nodes"
+      (nodeDropped)="onNodeDropped($event)"
+      [nodeTemplate]="nodeTemplate"
+      [repeaterTemplate]="repeaterTemplate" 
+      [node]="node">
+  </li>
+</ul>
+```
