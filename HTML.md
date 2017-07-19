@@ -10,7 +10,8 @@ A representation of a tree is made up of the following.
 ```html
 <ul pioneer-tree
   [configuration]="configuration"
-  [nodes]="nodes">
+  [nodes]="nodes"
+  #pt>
   <li pioneer-tree-node
       *ngFor="let node of nodes"
       (nodeDropped)="onNodeDropped($event)"

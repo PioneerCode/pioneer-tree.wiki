@@ -77,7 +77,8 @@ For information on how to structure your HTML, head on over to the [[HTML]] page
 </ng-template>
 <ul pioneer-tree
   [configuration]="configuration"
-  [nodes]="nodes">
+  [nodes]="nodes"
+  #pt>
   <li pioneer-tree-node
       *ngFor="let node of nodes"
       (nodeDropped)="onNodeDropped($event)"
