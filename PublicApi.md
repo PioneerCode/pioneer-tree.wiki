@@ -10,32 +10,32 @@ For example, you can add `#pt` like so.
 <ul pioneer-tree [configuration]="configuration" [nodes]="nodes" #pt>
 ```
 
-Inside your parent component, of which houses **pioneer-tree**, grab a reference to your **@ViewChild**
+Inside your parent component, of which houses **pioneer-tree**, grab a reference to your **@ViewChild**.
 
 ```javascript
   @ViewChild('pt')
   ptComponent: ViewChild;
 ```
 
-### ptComponent.pioneerTree.expandAllNodes()
+#### ptComponent.pioneerTree.expandAllNodes()
 
 Expands all nodes in your tree.
 
-### ptComponent.pioneerTree.collapseAllNodes()
+#### ptComponent.pioneerTree.collapseAllNodes()
 
 Collapses all nodes in your tree.
 
-### ptComponent.pioneerTree.collapseAllExpandThisSetActive(node)
+#### ptComponent.pioneerTree.collapseAllExpandThisSetActive(node)
 
 1) Collapses all nodes.
 2) Expands expands the **node** passed in and all parents up to root level.
 3) Sets the **node** to the current tracked and active node.
 
-### ptComponent.pioneerTree.getRawTree()
+#### ptComponent.pioneerTree.getRawTree()
 
 Returns your tree minus all expanded functionality. 
 
-### ptComponent.pioneerTree.getExpandedTree()
+#### ptComponent.pioneerTree.getExpandedTree()
 
 Returns your tree with all expanded functionality
 
@@ -47,7 +47,7 @@ The `pioneerTree` object is tacked onto your node and can be access by the dot o
 node.pioneerTree
 ```
 
-### node.pioneerTreeNode.isCollapsed()
+#### node.pioneerTreeNode.isCollapsed()
 
 Determine if the node is current in a collapsed state. 
 In a common context, collapsed means that the node's children are not viewable. 
