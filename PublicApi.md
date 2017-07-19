@@ -7,7 +7,7 @@ By way of, you will have access to this expanded functionality through the publi
   * [collapseAllExpandThisSetActive(node)](#ptpioneertreecollapseallexpandthissetactivenode)
   * [getRawTree()](#ptpioneerTreegetRawTree)
   * [getExpandedTree()](#ptpioneertreegetexpandedtree)
-* [pioneerTreeNode](#pioneerTreeNode)
+* [pioneerTreeNode](#pioneertreenode)
   * [isCollapsed()](#nodepioneertreenodeiscollapsed)
 
 ## pioneerTree
