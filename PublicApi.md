@@ -2,11 +2,13 @@ When Pioneer Tree initializes, it expands the functionality of each node in your
 By way of, you will have access to this expanded functionality through the public api exposed by Pioneer Tree. 
 
 * [pioneerTree](#pioneerTree)
-  * [expandAllNodes()](#ptcomponentpioneertreeexpandallnodes)
-  * [collapseAllNodes()](#ptcomponentpioneertreecollapseallnodes)
-  * [collapseAllExpandThisSetActive(node)](#ptcomponentpioneertreeexpandallnodes)
+  * [expandAllNodes()](#ptpioneertreeexpandallnodes)
+  * [collapseAllNodes()](#ptpioneertreecollapseallnodes)
+  * [collapseAllExpandThisSetActive(node)](#ptpioneertreecollapseallexpandthissetactivenode)
   * [getRawTree()](#ptpioneerTreegetRawTree)
-  * [getExpandedTree()](#ptpioneerTreegetExpandedTree())
+  * [getExpandedTree()](#ptpioneertreegetexpandedtree)
+* [pioneerTreeNode](#pioneerTreeNode)
+  * [isCollapsed()](#nodepioneertreenodeiscollapsed)
 
 ## pioneerTree
 
@@ -46,12 +48,12 @@ Returns your tree minus all expanded functionality.
 
 Returns your tree with all expanded functionality
 
-## pioneerTree
+## pioneerTreeNode
 
-The `pioneerTree` object is tacked onto your node and can be access by the dot operator like so.
+The `pioneerTreeNode` object is tacked onto your node and can be access by the dot operator like so.
 
 ```javascript
-node.pioneerTree
+node.pioneerTreeNode
 ```
 
 #### node.pioneerTreeNode.isCollapsed()
