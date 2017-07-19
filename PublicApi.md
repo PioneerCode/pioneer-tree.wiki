@@ -1,6 +1,13 @@
 When Pioneer Tree initializes, it expands the functionality of each node in your tree. 
 By way of, you will have access to this expanded functionality through the public api exposed by Pioneer Tree. 
 
+* [pioneerTree](#pioneerTree)
+  * [expandAllNodes()](#ptcomponentpioneertreeexpandallnodes)
+  * [collapseAllNodes()](#ptcomponentpioneertreecollapseallnodes)
+  * [collapseAllExpandThisSetActive(node)](#ptcomponentpioneertreeexpandallnodes)
+  * [getRawTree()](#ptpioneerTreegetRawTree)
+  * [getExpandedTree()](#ptpioneerTreegetExpandedTree())
+
 ## pioneerTree
 
 To access tree level operations, you need to to add a reference variable to your **pioneer-tree** component. 
@@ -14,28 +21,28 @@ Inside your parent component, of which houses **pioneer-tree**, grab a reference
 
 ```javascript
   @ViewChild('pt')
-  ptComponent: ViewChild;
+  pt: ViewChild;
 ```
 
-#### ptComponent.pioneerTree.expandAllNodes()
+#### pt.pioneerTree.expandAllNodes()
 
 Expands all nodes in your tree.
 
-#### ptComponent.pioneerTree.collapseAllNodes()
+#### pt.pioneerTree.collapseAllNodes()
 
 Collapses all nodes in your tree.
 
-#### ptComponent.pioneerTree.collapseAllExpandThisSetActive(node)
+#### pt.pioneerTree.collapseAllExpandThisSetActive(node)
 
 1) Collapses all nodes.
 2) Expands expands the **node** passed in and all parents up to root level.
 3) Sets the **node** to the current tracked and active node.
 
-#### ptComponent.pioneerTree.getRawTree()
+#### pt.pioneerTree.getRawTree()
 
 Returns your tree minus all expanded functionality. 
 
-#### ptComponent.pioneerTree.getExpandedTree()
+#### pt.pioneerTree.getExpandedTree()
 
 Returns your tree with all expanded functionality
 
