@@ -12,7 +12,7 @@ npm i @pioneer-code/pioneer-tree
 
 ### Import Module
 
-```javascript
+```typescript
 import { NgModule } from '@angular/core';
 import { BrowserModule } from '@angular/platform-browser';
 import { AppComponent } from './app.component';
@@ -34,8 +34,16 @@ export class AppModule { }
 
 ### Styles
 
+Import the prebuilt style located at `..\node_modules\@pioneer-code\pioneer-tree\themes`
+
 ```html
-<link rel="stylesheet" href="pioneer-tree.css">
+<link rel="stylesheet" href="pioneer-tree.min.css">
+```
+
+Or, import the scss file directly into your styling pipeline.
+
+```typescript
+@import '../../node_modules/font-awesome/scss/font-awesome.scss';
 ```
 
 ### Basic Markup
