@@ -10,15 +10,7 @@
 npm i @pioneer-code/pioneer-tree
 ```
 
-### Supply Module
-
-For example, in SystemJS you would add the following mapping.
-
-```javascript
-'@pioneer-code/pioneer-tree': 'npm:@pioneer-tree/pioneer-tree/dist/bundles/pioneer-tree.umd.js'
-```
-
-### Import 
+### Import Module
 
 ```javascript
 import { NgModule } from '@angular/core';
