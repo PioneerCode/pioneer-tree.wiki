@@ -43,7 +43,7 @@ Import the prebuilt style located at `..\node_modules\@pioneer-code\pioneer-tree
 Or, import the scss file directly into your styling pipeline.
 
 ```typescript
-@import '../../node_modules/font-awesome/scss/font-awesome.scss';
+@import "../node_modules/@pioneer-code/pioneer-tree/scss/pioneer-tree";
 ```
 
 ### Basic Markup
