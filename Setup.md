@@ -42,7 +42,7 @@ Import the prebuilt style located at `..\node_modules\@pioneer-code\pioneer-tree
 
 Or, import the scss file directly into your styling pipeline.
 
-```typescript
+```sass
 @import "../node_modules/@pioneer-code/pioneer-tree/scss/pioneer-tree";
 ```
 
