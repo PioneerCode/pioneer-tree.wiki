@@ -21,30 +21,30 @@ For example, you can add `#pt` like so.
 
 Inside your parent component, of which houses **pioneer-tree**, grab a reference to your **@ViewChild**.
 
-```javascript
+```typescript
   @ViewChild('pt')
-  pt: ViewChild;
+  pt: ViewChild : PioneerTreeComponent;
 ```
 
-#### pt.pioneerTree.expandAllNodes()
+#### this.pt.pioneerTree.expandAllNodes()
 
 Expands all nodes in your tree.
 
-#### pt.pioneerTree.collapseAllNodes()
+#### this.pt.pioneerTree.collapseAllNodes()
 
 Collapses all nodes in your tree.
 
-#### pt.pioneerTree.collapseAllExpandThisSetActive(node)
+#### this.pt.pioneerTree.collapseAllExpandThisSetActive(node)
 
 1) Collapses all nodes.
 2) Expands expands the **node** passed in and all parents up to root level.
 3) Sets the **node** to the current tracked and active node.
 
-#### pt.pioneerTree.getRawTree()
+#### this.pt.pioneerTree.getRawTree()
 
 Returns your tree minus all expanded functionality. 
 
-#### pt.pioneerTree.getExpandedTree()
+#### this.pt.pioneerTree.getExpandedTree()
 
 Returns your tree with all expanded functionality
 
