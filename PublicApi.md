@@ -32,7 +32,14 @@ Expands all nodes in your tree.
 
 #### this.pt.pioneerTree.collapseAllNodes()
 
-Collapses all nodes in your tree.
+Collapses all nodes in your tree. You can optional supply a depth parameter to tell pioneer tree to collapse everything up to a certain depth in the tree.
+
+* Ability to specify the depth you want the `collapseAllNodes()` function to collapse to.
+```typescript
+const depth = 1;
+this.pt.ptree.collapseAllNodes(depth);
+```
+
 
 #### this.pt.pioneerTree.collapseAllExpandThisSetActive(node)
 
